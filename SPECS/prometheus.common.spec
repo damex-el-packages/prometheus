@@ -92,3 +92,7 @@ EOF
 
 %files -n prometheus-promtool
 %{_bindir}/promtool
+
+%changelog
+* %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}
+- History: https://github.com/damex-el-packages/prometheus/commits/production

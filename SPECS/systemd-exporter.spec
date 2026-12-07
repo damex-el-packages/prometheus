@@ -68,3 +68,7 @@ EOF
 %{_bindir}/systemd-exporter
 %{_unitdir}/systemd-exporter.service
 %config(noreplace) %{_sysconfdir}/default/systemd-exporter
+
+%changelog
+* %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}
+- History: https://github.com/damex-el-packages/prometheus/commits/production

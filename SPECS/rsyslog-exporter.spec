@@ -29,3 +29,7 @@ go mod download
 
 %files
 %{_bindir}/rsyslog-exporter
+
+%changelog
+* %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}
+- History: https://github.com/damex-el-packages/prometheus/commits/production

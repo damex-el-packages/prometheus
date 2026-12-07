@@ -84,3 +84,7 @@ EOF
 %{_sysusersdir}/%{name}.conf
 %config(noreplace) %{_sharedstatedir}/prometheus/postgresql-exporter-queries.yml
 %dir %attr(755, prometheus, prometheus)%{_sharedstatedir}/prometheus
+
+%changelog
+* %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}
+- History: https://github.com/damex-el-packages/prometheus/commits/production

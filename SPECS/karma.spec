@@ -75,3 +75,7 @@ EOF
 %{_unitdir}/karma.service
 %config(noreplace) %{_sysconfdir}/default/karma
 %{_sysusersdir}/%{name}.conf
+
+%changelog
+* %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}
+- History: https://github.com/damex-el-packages/prometheus/commits/production

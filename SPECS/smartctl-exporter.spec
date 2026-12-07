@@ -69,3 +69,7 @@ EOF
 %{_bindir}/smartctl-exporter
 %{_unitdir}/smartctl-exporter.service
 %config(noreplace) %{_sysconfdir}/default/smartctl-exporter
+
+%changelog
+* %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}
+- History: https://github.com/damex-el-packages/prometheus/commits/production
