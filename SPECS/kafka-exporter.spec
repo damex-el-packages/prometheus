@@ -2,7 +2,7 @@
 %undefine source_date_epoch_from_changelog
 
 Name: kafka-exporter
-Version: 1.9.0
+Version: 1.12.0
 Release: 1%{?dist}
 Summary: Prometheus Kafka Exporter
 License: ASL 2.0
