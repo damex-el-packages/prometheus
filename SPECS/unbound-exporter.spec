@@ -2,7 +2,7 @@
 %undefine source_date_epoch_from_changelog
 
 Name: unbound-exporter
-Version: 0.5.0
+Version: 0.6.0
 Release: 1%{?dist}
 Summary: Prometheus Unbound Exporter
 License: ASL 2.0
