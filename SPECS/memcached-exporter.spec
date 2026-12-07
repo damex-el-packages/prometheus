@@ -11,6 +11,7 @@ Source: https://github.com/prometheus/memcached_exporter/archive/refs/tags/v%{ve
 %{?systemd_requires}
 Requires(pre): shadow-utils
 BuildRequires: golang >= 1.27.0, golang < 1.28.0
+BuildRequires: go-rpm-macros
 
 %description
 Prometheus exporter for Memcached server metrics.
@@ -21,8 +22,9 @@ Prometheus exporter for Memcached server metrics.
 %build
 cd %{_builddir}/memcached_exporter-%{version}
 export GOFLAGS=-buildvcs=false
+export GO111MODULE=on
 go mod download
-go build -C cmd/memcached_exporter -o $(pwd)/memcached-exporter
+%gobuild -o $(pwd)/memcached-exporter ./cmd/memcached_exporter
 
 %install
 %{__install} -d %{buildroot}%{_bindir}

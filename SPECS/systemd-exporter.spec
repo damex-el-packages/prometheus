@@ -10,6 +10,7 @@ URL: https://github.com/prometheus-community/systemd_exporter
 Source: https://github.com/prometheus-community/systemd_exporter/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
 %{?systemd_requires}
 BuildRequires: golang >= 1.27.0, golang < 1.28.0
+BuildRequires: go-rpm-macros
 
 %description
 Prometheus exporter for systemd units, written in Go.
@@ -20,8 +21,9 @@ Prometheus exporter for systemd units, written in Go.
 %build
 cd %{_builddir}/systemd_exporter-%{version}
 export GOFLAGS=-buildvcs=false
+export GO111MODULE=on
 go mod download
-go build -o $(pwd)/systemd-exporter
+%gobuild -o $(pwd)/systemd-exporter .
 
 %install
 %{__install} -d %{buildroot}%{_bindir}

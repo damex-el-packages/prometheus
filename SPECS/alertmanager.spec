@@ -13,6 +13,7 @@ Source1: https://github.com/prometheus/alertmanager/releases/download/v%{version
 Requires(pre): shadow-utils
 Requires: alertmanager-amtool
 BuildRequires: golang >= 1.27.0, golang < 1.28.0
+BuildRequires: go-rpm-macros
 
 %package -n alertmanager-amtool
 Summary: Tooling for the Alertmanager
@@ -31,9 +32,10 @@ Tooling for the Alertmanager
 
 %build
 export GOFLAGS=-buildvcs=false
+export GO111MODULE=on
 go mod download
-go build -C cmd/alertmanager -o $(pwd)/alertmanager
-go build -C cmd/amtool -o $(pwd)/amtool
+%gobuild -o $(pwd)/alertmanager ./cmd/alertmanager
+%gobuild -o $(pwd)/amtool ./cmd/amtool
 
 %install
 %{__install} -d %{buildroot}%{_bindir}

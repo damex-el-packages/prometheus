@@ -11,6 +11,7 @@ Source: https://github.com/prometheus-community/smartctl_exporter/archive/refs/t
 %{?systemd_requires}
 Requires: smartmontools >= 1:7.0
 BuildRequires: golang >= 1.27.0, golang < 1.28.0
+BuildRequires: go-rpm-macros
 
 %description
 Export smartctl statistics to prometheus
@@ -21,8 +22,9 @@ Export smartctl statistics to prometheus
 %build
 cd %{_builddir}/smartctl_exporter-%{version}
 export GOFLAGS=-buildvcs=false
+export GO111MODULE=on
 go mod download
-go build -o $(pwd)/smartctl-exporter
+%gobuild -o $(pwd)/smartctl-exporter .
 
 %install
 %{__install} -d %{buildroot}%{_bindir}

@@ -11,6 +11,7 @@ Source: https://github.com/oliver006/redis_exporter/archive/refs/tags/v%{version
 %{?systemd_requires}
 Requires(pre): shadow-utils
 BuildRequires: golang >= 1.27.0, golang < 1.28.0
+BuildRequires: go-rpm-macros
 
 %description
 Prometheus exporter for Valkey metrics (Redis-compatible).
@@ -22,8 +23,9 @@ Supports Valkey and Redis 2.x, 3.x, 4.x, 5.x, 6.x, and 7.x
 %build
 cd %{_builddir}/redis_exporter-%{version}
 export GOFLAGS=-buildvcs=false
+export GO111MODULE=on
 go mod download
-go build -o $(pwd)/redis-exporter
+%gobuild -o $(pwd)/redis-exporter .
 
 %install
 %{__install} -d %{buildroot}%{_bindir}

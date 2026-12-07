@@ -11,6 +11,7 @@ Source: https://github.com/danielqsj/kafka_exporter/archive/refs/tags/v%{version
 %{?systemd_requires}
 Requires(pre): shadow-utils
 BuildRequires: golang >= 1.27.0, golang < 1.28.0
+BuildRequires: go-rpm-macros
 
 %description
 Kafka exporter for Prometheus.
@@ -21,8 +22,9 @@ Kafka exporter for Prometheus.
 %build
 cd %{_builddir}/kafka_exporter-%{version}
 export GOFLAGS=-buildvcs=false
+export GO111MODULE=on
 go mod download
-go build -o $(pwd)/kafka-exporter
+%gobuild -o $(pwd)/kafka-exporter .
 
 %install
 %{__install} -d %{buildroot}%{_bindir}

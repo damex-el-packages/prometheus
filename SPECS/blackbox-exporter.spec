@@ -11,6 +11,7 @@ Source: https://github.com/prometheus/blackbox_exporter/archive/refs/tags/v%{ver
 %{?systemd_requires}
 Requires(pre): shadow-utils
 BuildRequires: golang >= 1.27.0, golang < 1.28.0
+BuildRequires: go-rpm-macros
 
 %description
 The blackbox exporter allows blackbox probing of endpoints over HTTP, HTTPS, DNS, TCP and ICMP.
@@ -21,8 +22,9 @@ The blackbox exporter allows blackbox probing of endpoints over HTTP, HTTPS, DNS
 %build
 cd %{_builddir}/blackbox_exporter-%{version}
 export GOFLAGS=-buildvcs=false
+export GO111MODULE=on
 go mod download
-go build -o $(pwd)/blackbox-exporter
+%gobuild -o $(pwd)/blackbox-exporter .
 
 %install
 %{__install} -d %{buildroot}%{_bindir}

@@ -9,6 +9,7 @@ License: Apache-2.0
 URL: https://github.com/prometheus-community/rsyslog_exporter
 Source: https://github.com/prometheus-community/rsyslog_exporter/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
 BuildRequires: golang >= 1.27.0, golang < 1.28.0
+BuildRequires: go-rpm-macros
 
 %description
 Prometheus exporter for rsyslog server metrics.
@@ -19,8 +20,9 @@ Prometheus exporter for rsyslog server metrics.
 %build
 cd %{_builddir}/rsyslog_exporter-%{version}
 export GOFLAGS=-buildvcs=false
+export GO111MODULE=on
 go mod download
-go build -o %{name}
+%gobuild -o $(pwd)/rsyslog-exporter .
 
 %install
 %{__install} -d %{buildroot}%{_bindir}

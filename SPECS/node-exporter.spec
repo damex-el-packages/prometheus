@@ -11,6 +11,7 @@ Source: https://github.com/prometheus/node_exporter/archive/refs/tags/v%{version
 %{?systemd_requires}
 Requires(pre): shadow-utils
 BuildRequires: golang >= 1.27.0, golang < 1.28.0
+BuildRequires: go-rpm-macros
 
 %description
 Prometheus exporter for hardware and OS metrics exposed by *NIX kernels, written in Go with pluggable metric collectors.
@@ -21,8 +22,9 @@ Prometheus exporter for hardware and OS metrics exposed by *NIX kernels, written
 %build
 cd %{_builddir}/node_exporter-%{version}
 export GOFLAGS=-buildvcs=false
+export GO111MODULE=on
 go mod download
-go build -o $(pwd)/node-exporter
+%gobuild -o $(pwd)/node-exporter .
 
 %install
 %{__install} -d %{buildroot}%{_bindir}
