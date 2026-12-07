@@ -2,7 +2,7 @@
 %undefine source_date_epoch_from_changelog
 
 Name: node-exporter
-Version: 1.12.1
+Version: 1.13.1
 Release: 1%{?dist}
 Summary: Prometheus Node Exporter
 License: ASL 2.0
