@@ -37,8 +37,6 @@ Description=prometheus smartctl exporter
 Documentation=%{url}
 
 [Service]
-User=root
-Group=root
 EnvironmentFile=%{_sysconfdir}/default/smartctl-exporter
 ExecStart=%{_bindir}/smartctl-exporter \$ARGUMENTS
 ExecReload=%{_bindir}/kill -HUP \$MAINPID

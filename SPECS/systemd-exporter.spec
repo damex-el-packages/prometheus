@@ -36,8 +36,6 @@ Description=prometheus systemd exporter
 Documentation=%{url}
 
 [Service]
-User=root
-Group=root
 EnvironmentFile=%{_sysconfdir}/default/systemd-exporter
 ExecStart=%{_bindir}/systemd-exporter \$ARGUMENTS
 ExecReload=%{_bindir}/kill -HUP \$MAINPID
