@@ -1,0 +1,1 @@
+../promu.spec
