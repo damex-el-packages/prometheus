@@ -1,2 +1,2 @@
-%global prometheus_version 3.13.1
+%global prometheus_version 3.13.6
 %include SPECS/prometheus.common.spec
