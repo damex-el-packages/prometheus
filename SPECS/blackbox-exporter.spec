@@ -2,7 +2,7 @@
 %undefine source_date_epoch_from_changelog
 
 Name: blackbox-exporter
-Version: 0.28.0
+Version: 0.30.0
 Release: 1%{?dist}
 Summary: Prometheus Blackbox Exporter
 License: ASL 2.0
