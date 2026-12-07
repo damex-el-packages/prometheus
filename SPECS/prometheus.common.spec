@@ -5,7 +5,7 @@ Name: prometheus
 Version: %{prometheus_version}
 Release: 1%{?dist}
 Summary: monitoring system and time series database
-License: ASL 2.0
+License: Apache-2.0
 URL: https://prometheus.io
 Source0: https://github.com/prometheus/prometheus/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
 Source1: https://github.com/prometheus/prometheus/releases/download/v%{version}/prometheus-web-ui-%{version}.tar.gz

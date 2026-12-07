@@ -5,7 +5,7 @@ Name: alertmanager
 Version: 0.35.1
 Release: 1%{?dist}
 Summary: The Alertmanager handles alerts sent by client applications such as the Prometheus server.
-License: ASL 2.0
+License: Apache-2.0
 URL: https://prometheus.io
 Source0: https://github.com/prometheus/alertmanager/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
 Source1: https://github.com/prometheus/alertmanager/releases/download/v%{version}/alertmanager-web-ui-%{version}.tar.gz

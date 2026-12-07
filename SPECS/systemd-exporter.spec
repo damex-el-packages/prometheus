@@ -5,7 +5,7 @@ Name: systemd-exporter
 Version: 0.7.0
 Release: 1%{?dist}
 Summary: prometheus systemd exporter
-License: ASL 2.0
+License: Apache-2.0
 URL: https://github.com/prometheus-community/systemd_exporter
 Source: https://github.com/prometheus-community/systemd_exporter/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
 %{?systemd_requires}

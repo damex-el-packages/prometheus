@@ -5,7 +5,7 @@ Name: postgresql-exporter
 Version: 0.21.1
 Release: 1%{?dist}
 Summary: Prometheus PostgreSQL Metrics Exporter
-License: ASL 2.0
+License: Apache-2.0
 URL: https://github.com/prometheus-community/postgres_exporter
 Source: https://github.com/prometheus-community/postgres_exporter/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
 %{?systemd_requires}

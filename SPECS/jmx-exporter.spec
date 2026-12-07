@@ -5,7 +5,7 @@ Name: jmx-exporter
 Version: 1.7.0
 Release: 1%{?dist}
 Summary: JMX Exporter (Standalone)
-License: ASL 2.0
+License: Apache-2.0
 URL: https://github.com/prometheus/jmx_exporter
 Source: https://github.com/prometheus/jmx_exporter/archive/refs/tags/%{version}.tar.gz#/%{name}-%{version}.tar.gz
 %{?systemd_requires}

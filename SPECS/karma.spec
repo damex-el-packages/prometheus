@@ -5,7 +5,7 @@ Name: karma
 Version: 0.134
 Release: 1%{?dist}
 Summary: Alert dashboard for Prometheus Alertmanager
-License: ASL 2.0
+License: Apache-2.0
 URL: https://karma-dashboard.io
 Source: https://github.com/prymitive/karma/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
 %{?systemd_requires}

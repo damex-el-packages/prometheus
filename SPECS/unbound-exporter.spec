@@ -5,7 +5,7 @@ Name: unbound-exporter
 Version: 0.6.0
 Release: 1%{?dist}
 Summary: Prometheus Unbound Exporter
-License: ASL 2.0
+License: Apache-2.0
 URL: https://github.com/letsencrypt/unbound_exporter
 Source: https://github.com/letsencrypt/unbound_exporter/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
 %{?systemd_requires}

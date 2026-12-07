@@ -5,7 +5,7 @@ Name: kafka-exporter
 Version: 1.12.0
 Release: 1%{?dist}
 Summary: Prometheus Kafka Exporter
-License: ASL 2.0
+License: Apache-2.0
 URL: https://github.com/danielqsj/kafka_exporter
 Source: https://github.com/danielqsj/kafka_exporter/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
 %{?systemd_requires}
