@@ -1,3 +1,5 @@
+%define autochangelog * %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}\
+- History: https://github.com/damex-el-packages/prometheus/commits/production
 %define debug_package %{nil}
 %define disttype %{expand:%%(/usr/lib/rpm/redhat/dist.sh --disttype)}
 %define distnum %{expand:%%(/usr/lib/rpm/redhat/dist.sh --distnum)}
@@ -30,5 +32,4 @@ EOF
 %config %{_sysconfdir}/yum.repos.d/damex-prometheus.repo
 
 %changelog
-* %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}
-- History: https://github.com/damex-el-packages/prometheus/commits/production
+%autochangelog

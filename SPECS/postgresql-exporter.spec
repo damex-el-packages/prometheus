@@ -1,3 +1,5 @@
+%define autochangelog * %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}\
+- History: https://github.com/damex-el-packages/prometheus/commits/production
 %define debug_package %{nil}
 
 Name: postgresql-exporter
@@ -86,5 +88,4 @@ EOF
 %dir %attr(755, prometheus, prometheus)%{_sharedstatedir}/prometheus
 
 %changelog
-* %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}
-- History: https://github.com/damex-el-packages/prometheus/commits/production
+%autochangelog

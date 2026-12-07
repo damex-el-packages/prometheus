@@ -1,3 +1,5 @@
+%define autochangelog * %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}\
+- History: https://github.com/damex-el-packages/prometheus/commits/production
 %define debug_package %{nil}
 
 Name: kafka-exporter
@@ -79,5 +81,4 @@ EOF
 %{_sysusersdir}/%{name}.conf
 
 %changelog
-* %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}
-- History: https://github.com/damex-el-packages/prometheus/commits/production
+%autochangelog
