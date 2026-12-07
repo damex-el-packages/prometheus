@@ -73,7 +73,6 @@ EOF
 %systemd_postun redis-exporter.service
 
 %files
-%defattr(-,root,root,-)
 %{_bindir}/redis-exporter
 %{_unitdir}/redis-exporter.service
 %config(noreplace) %{_sysconfdir}/default/redis-exporter

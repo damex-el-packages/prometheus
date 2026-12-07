@@ -72,7 +72,6 @@ EOF
 %systemd_postun memcached-exporter.service
 
 %files
-%defattr(-,root,root,-)
 %{_bindir}/memcached-exporter
 %{_unitdir}/memcached-exporter.service
 %config(noreplace) %{_sysconfdir}/default/memcached-exporter

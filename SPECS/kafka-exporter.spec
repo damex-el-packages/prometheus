@@ -72,7 +72,6 @@ EOF
 %systemd_postun kafka-exporter.service
 
 %files
-%defattr(-,root,root,-)
 %{_bindir}/kafka-exporter
 %{_unitdir}/kafka-exporter.service
 %config(noreplace) %{_sysconfdir}/default/kafka-exporter

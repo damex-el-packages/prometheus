@@ -27,5 +27,4 @@ go build -o %{name}
 %{__install} -m 755 rsyslog-exporter %{buildroot}%{_bindir}/rsyslog-exporter
 
 %files
-%defattr(-,root,root,-)
 %{_bindir}/rsyslog-exporter

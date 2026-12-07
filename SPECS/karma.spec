@@ -72,7 +72,6 @@ EOF
 %systemd_postun karma.service
 
 %files
-%defattr(-,root,root,-)
 %{_bindir}/karma
 %{_unitdir}/karma.service
 %config(noreplace) %{_sysconfdir}/default/karma

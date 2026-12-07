@@ -28,5 +28,4 @@ gpgkey = https://yum-repositories.damex.org/prometheus/prometheus-2036-09-25.asc
 EOF
 
 %files
-%defattr(-,root,root,-)
 %config %{_sysconfdir}/yum.repos.d/damex-prometheus.repo

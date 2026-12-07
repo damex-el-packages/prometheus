@@ -65,7 +65,6 @@ EOF
 %systemd_postun smartctl-exporter.service
 
 %files
-%defattr(-,root,root,-)
 %{_bindir}/smartctl-exporter
 %{_unitdir}/smartctl-exporter.service
 %config(noreplace) %{_sysconfdir}/default/smartctl-exporter

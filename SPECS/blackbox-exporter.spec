@@ -77,7 +77,6 @@ EOF
 %systemd_postun blackbox-exporter.service
 
 %files
-%defattr(-,root,root,-)
 %{_bindir}/blackbox-exporter
 %{_unitdir}/blackbox-exporter.service
 %dir %{_sysconfdir}/blackbox-exporter

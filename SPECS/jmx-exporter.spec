@@ -85,7 +85,6 @@ EOF
 %systemd_postun %{name}.service
 
 %files
-%defattr(-,root,root,-)
 %{_sharedstatedir}/%{name}/%{name}.jar
 %{_unitdir}/%{name}.service
 %config(noreplace) %{_sysconfdir}/default/%{name}
@@ -93,6 +92,5 @@ EOF
 %{_sysusersdir}/%{name}.conf
 
 %files -n jmx-exporter-agent
-%defattr(-,root,root,-)
 %{_sharedstatedir}/%{name}/jmx-exporter-agent.jar
 %config(noreplace) %{_sysconfdir}/%{name}-agent/%{name}-agent.yml

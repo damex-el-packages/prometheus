@@ -87,7 +87,6 @@ EOF
 %systemd_postun alertmanager.service
 
 %files
-%defattr(-,root,root,-)
 %{_bindir}/alertmanager
 %dir %{_sysconfdir}/alertmanager
 %config(noreplace) %{_sysconfdir}/alertmanager/alertmanager.yml
@@ -97,5 +96,4 @@ EOF
 %dir %attr(755, prometheus, prometheus)%{_sharedstatedir}/alertmanager
 
 %files -n alertmanager-amtool
-%defattr(-,root,root,-)
 %{_bindir}/amtool

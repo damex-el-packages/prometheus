@@ -83,7 +83,6 @@ EOF
 %systemd_postun prometheus.service
 
 %files
-%defattr(-,root,root,-)
 %{_bindir}/prometheus
 %dir %{_sysconfdir}/prometheus
 %config(noreplace) %{_sysconfdir}/prometheus/prometheus.yml
@@ -93,5 +92,4 @@ EOF
 %dir %attr(755, prometheus, prometheus)%{_sharedstatedir}/prometheus
 
 %files -n prometheus-promtool
-%defattr(-,root,root,-)
 %{_bindir}/promtool

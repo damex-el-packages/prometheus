@@ -72,7 +72,6 @@ EOF
 %systemd_postun node-exporter.service
 
 %files
-%defattr(-,root,root,-)
 %{_bindir}/node-exporter
 %{_unitdir}/node-exporter.service
 %config(noreplace) %{_sysconfdir}/default/node-exporter

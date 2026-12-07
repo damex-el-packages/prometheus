@@ -77,7 +77,6 @@ EOF
 %systemd_postun postgresql-exporter.service
 
 %files
-%defattr(-,root,root,-)
 %{_bindir}/postgresql-exporter
 %{_unitdir}/postgresql-exporter.service
 %config(noreplace) %{_sysconfdir}/default/postgresql-exporter

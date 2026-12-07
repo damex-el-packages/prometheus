@@ -72,7 +72,6 @@ EOF
 %systemd_postun unbound-exporter.service
 
 %files
-%defattr(-,root,root,-)
 %{_bindir}/unbound-exporter
 %{_unitdir}/unbound-exporter.service
 %config(noreplace) %{_sysconfdir}/default/unbound-exporter
