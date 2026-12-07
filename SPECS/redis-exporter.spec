@@ -10,7 +10,7 @@ URL: https://github.com/oliver006/redis_exporter
 Source: https://github.com/oliver006/redis_exporter/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
 %{?systemd_requires}
 Requires(pre): shadow-utils
-BuildRequires: golang >= 1.26.0, golang < 1.27.0
+BuildRequires: golang >= 1.27.0, golang < 1.28.0
 
 %description
 Prometheus exporter for Valkey metrics (Redis-compatible).

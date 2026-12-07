@@ -8,7 +8,7 @@ Summary: Prometheus Rsyslog Exporter
 License: ASL 2.0
 URL: https://github.com/prometheus-community/rsyslog_exporter
 Source: https://github.com/prometheus-community/rsyslog_exporter/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
-BuildRequires: golang >= 1.26.0, golang < 1.27.0
+BuildRequires: golang >= 1.27.0, golang < 1.28.0
 
 %description
 Prometheus exporter for rsyslog server metrics.

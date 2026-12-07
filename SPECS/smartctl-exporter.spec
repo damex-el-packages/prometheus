@@ -10,7 +10,7 @@ URL: https://github.com/prometheus-community/smartctl_exporter
 Source: https://github.com/prometheus-community/smartctl_exporter/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
 %{?systemd_requires}
 Requires: smartmontools >= 1:7.0
-BuildRequires: golang >= 1.26.0, golang < 1.27.0
+BuildRequires: golang >= 1.27.0, golang < 1.28.0
 
 %description
 Export smartctl statistics to prometheus

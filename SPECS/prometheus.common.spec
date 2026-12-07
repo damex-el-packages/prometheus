@@ -12,7 +12,7 @@ Source1: https://github.com/prometheus/prometheus/releases/download/v%{version}/
 %{?systemd_requires}
 Requires: prometheus-promtool
 Requires(pre): shadow-utils
-BuildRequires: golang >= 1.26.0, golang < 1.27.0
+BuildRequires: golang >= 1.27.0, golang < 1.28.0
 
 %package -n prometheus-promtool
 Summary: Tooling for the Prometheus monitoring system
