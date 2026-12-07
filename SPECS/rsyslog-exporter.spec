@@ -2,7 +2,7 @@
 %undefine source_date_epoch_from_changelog
 
 Name: rsyslog-exporter
-Version: 1.1.0
+Version: 1.2.0
 Release: 1%{?dist}
 Summary: Prometheus Rsyslog Exporter
 License: ASL 2.0
