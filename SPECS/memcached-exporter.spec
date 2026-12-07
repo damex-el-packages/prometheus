@@ -2,7 +2,7 @@
 %undefine source_date_epoch_from_changelog
 
 Name: memcached-exporter
-Version: 0.15.5
+Version: 0.18.0
 Release: 1%{?dist}
 Summary: Prometheus Memcached Metrics Exporter
 License: ASL 2.0
