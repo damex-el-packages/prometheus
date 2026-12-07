@@ -21,7 +21,6 @@ Prometheus exporter for hardware and OS metrics exposed by *NIX kernels, written
 %autosetup -n node_exporter-%{version}
 
 %build
-cd %{_builddir}/node_exporter-%{version}
 export GOFLAGS=-buildvcs=false
 export GO111MODULE=on
 go mod download

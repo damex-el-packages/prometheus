@@ -22,7 +22,6 @@ Supports Valkey and Redis 2.x, 3.x, 4.x, 5.x, 6.x, and 7.x
 %autosetup -n redis_exporter-%{version}
 
 %build
-cd %{_builddir}/redis_exporter-%{version}
 export GOFLAGS=-buildvcs=false
 export GO111MODULE=on
 go mod download

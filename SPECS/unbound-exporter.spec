@@ -21,7 +21,6 @@ Prometheus exporter for Unbound metrics, written in Go with pluggable metric col
 %autosetup -n unbound_exporter-%{version}
 
 %build
-cd %{_builddir}/unbound_exporter-%{version}
 export GOFLAGS=-buildvcs=false
 export GO111MODULE=on
 go mod download

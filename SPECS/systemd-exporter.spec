@@ -20,7 +20,6 @@ Prometheus exporter for systemd units, written in Go.
 %autosetup -n systemd_exporter-%{version}
 
 %build
-cd %{_builddir}/systemd_exporter-%{version}
 export GOFLAGS=-buildvcs=false
 export GO111MODULE=on
 go mod download

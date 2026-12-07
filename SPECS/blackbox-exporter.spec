@@ -21,7 +21,6 @@ The blackbox exporter allows blackbox probing of endpoints over HTTP, HTTPS, DNS
 %autosetup -n blackbox_exporter-%{version}
 
 %build
-cd %{_builddir}/blackbox_exporter-%{version}
 export GOFLAGS=-buildvcs=false
 export GO111MODULE=on
 go mod download

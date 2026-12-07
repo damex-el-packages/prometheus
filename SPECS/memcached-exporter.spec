@@ -21,7 +21,6 @@ Prometheus exporter for Memcached server metrics.
 %autosetup -n memcached_exporter-%{version}
 
 %build
-cd %{_builddir}/memcached_exporter-%{version}
 export GOFLAGS=-buildvcs=false
 export GO111MODULE=on
 go mod download

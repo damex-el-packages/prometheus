@@ -19,7 +19,6 @@ Prometheus exporter for rsyslog server metrics.
 %autosetup -n rsyslog_exporter-%{version}
 
 %build
-cd %{_builddir}/rsyslog_exporter-%{version}
 export GOFLAGS=-buildvcs=false
 export GO111MODULE=on
 go mod download

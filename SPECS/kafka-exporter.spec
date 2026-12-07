@@ -21,7 +21,6 @@ Kafka exporter for Prometheus.
 %autosetup -n kafka_exporter-%{version}
 
 %build
-cd %{_builddir}/kafka_exporter-%{version}
 export GOFLAGS=-buildvcs=false
 export GO111MODULE=on
 go mod download

@@ -21,7 +21,6 @@ Prometheus exporter for PostgreSQL server metrics.
 %autosetup -n postgres_exporter-%{version}
 
 %build
-cd %{_builddir}/postgres_exporter-%{version}
 export GOFLAGS=-buildvcs=false
 export GO111MODULE=on
 go mod download

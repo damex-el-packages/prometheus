@@ -27,7 +27,6 @@ The JMX Exporter is a collector to capture JMX MBean values.
 %autosetup -n jmx_exporter-%{version}
 
 %build
-cd %{_builddir}/jmx_exporter-%{version}
 ./mvnw clean package -Dparamixel.skipTests=true
 
 %install

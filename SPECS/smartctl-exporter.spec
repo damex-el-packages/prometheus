@@ -21,7 +21,6 @@ Export smartctl statistics to prometheus
 %autosetup -n smartctl_exporter-%{version}
 
 %build
-cd %{_builddir}/smartctl_exporter-%{version}
 export GOFLAGS=-buildvcs=false
 export GO111MODULE=on
 go mod download
