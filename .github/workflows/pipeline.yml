@@ -14,5 +14,6 @@ jobs:
       gpg_key_id: A51F4C91D2EA42AB
       gpg_public_key: prometheus-2036-09-25.asc
       gpg_public_keyring: prometheus-2036-09-25.gpg
+      build_with_published_repository: true
       publish: ${{ github.ref == 'refs/heads/production' }}
     secrets: inherit

@@ -14,6 +14,7 @@ Source1: https://github.com/prometheus/prometheus/releases/download/v%{version}/
 Requires: prometheus-promtool
 Requires(pre): shadow-utils
 BuildRequires: golang >= 1.27.0, golang < 1.28.0
+BuildRequires: promu
 
 %package -n prometheus-promtool
 Summary: Tooling for the Prometheus monitoring system
@@ -30,7 +31,7 @@ Tooling for the Prometheus monitoring system
 
 %build
 export GOFLAGS=-buildvcs=false
-make build PREBUILT_ASSETS_STATIC_DIR=$(pwd)/static
+make build PREBUILT_ASSETS_STATIC_DIR=$(pwd)/static PROMU=%{_bindir}/promu
 
 %install
 %{__install} -d %{buildroot}%{_sharedstatedir}/prometheus
